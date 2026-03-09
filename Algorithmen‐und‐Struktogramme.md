@@ -218,3 +218,9 @@ Das System nutzt grundlegende Programmierstrukturen:
 - Funktionsaufrufe
 
 Damit wird eine einfache Wissensdatenbank für Hotline-Mitarbeiter umgesetzt.
+
+##Struktogramm
+<img width="3754" height="6549" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/d06c2315-ecf9-44b2-9bb1-5366a55f7a4e" />
+
+
+
