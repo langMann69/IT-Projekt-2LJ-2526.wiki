@@ -33,7 +33,7 @@ Ablauf:
 
 ---
 
-## Pseudocode
+Pseudocode
 
 
 Einlesen frage
@@ -68,7 +68,7 @@ Ablauf:
 
 ---
 
-## Pseudocode
+Pseudocode
 
 
 Einlesen suchbegriff
@@ -103,7 +103,7 @@ Ablauf:
 
 ---
 
-## Pseudocode
+Pseudocode
 
 
 daten = lade_daten()
@@ -134,7 +134,7 @@ Nicht mehr relevante Fragen können gelöscht werden.
 
 ---
 
-## Pseudocode
+Pseudocode
 
 
 daten = lade_daten()
@@ -162,7 +162,7 @@ Der Benutzer wählt eine Funktion aus.
 
 ---
 
-## Pseudocode
+Pseudocode
 
 
 Wiederhole solange Programm aktiv
