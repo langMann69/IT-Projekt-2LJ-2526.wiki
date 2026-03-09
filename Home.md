@@ -16,7 +16,7 @@ Teamname: Hotline-System
 
 Teammitglieder:
 - Paul Lang
-- Dennis
+- Dennis Singer
 
 Product Owner:
 - Herr Meinicke
