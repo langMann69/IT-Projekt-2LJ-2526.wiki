@@ -35,7 +35,7 @@ Ablauf:
 
 Pseudocode
 
-
+```
 Einlesen frage
 Einlesen loesung
 
@@ -50,7 +50,7 @@ daten anhängen eintrag
 speichere_daten(daten)
 
 Ausgabe "Eintrag gespeichert"
-
+````
 
 ---
 
@@ -70,7 +70,7 @@ Ablauf:
 
 Pseudocode
 
-
+```
 Einlesen suchbegriff
 
 daten = lade_daten()
@@ -79,10 +79,12 @@ Wiederhole für jeden eintrag in daten
 
 Wenn suchbegriff in frage oder loesung
 
-    Ausgabe frage
-    Ausgabe loesung
+Ausgabe frage
+Ausgabe loesung
 
 Ende
+
+````
 
 
 ---
@@ -105,7 +107,7 @@ Ablauf:
 
 Pseudocode
 
-
+````
 daten = lade_daten()
 
 Ausgabe alle fragen
@@ -116,15 +118,17 @@ Wiederhole für jeden eintrag
 
 Wenn eintrag.id == id
 
-    Einlesen neue_frage
-    Einlesen neue_loesung
+Einlesen neue_frage
 
-    Zuweisung frage = neue_frage
-    Zuweisung loesung = neue_loesung
+Einlesen neue_loesung
+
+Zuweisung frage = neue_frage
+
+Zuweisung loesung = neue_loesung
 
 speichere_daten(daten)
 
-
+````
 ---
 
 # Algorithmus 4: Frage löschen
@@ -136,7 +140,7 @@ Nicht mehr relevante Fragen können gelöscht werden.
 
 Pseudocode
 
-
+````
 daten = lade_daten()
 
 Ausgabe alle fragen
@@ -147,11 +151,11 @@ Wiederhole für jeden eintrag
 
 Wenn eintrag.id == id
 
-    eintrag entfernen
+eintrag entfernen
 
 speichere_daten(daten)
 
-
+````
 ---
 
 # Hauptalgorithmus: Menüsteuerung
@@ -164,7 +168,7 @@ Der Benutzer wählt eine Funktion aus.
 
 Pseudocode
 
-
+````
 Wiederhole solange Programm aktiv
 
 Ausgabe Menü
@@ -188,7 +192,7 @@ Wenn Auswahl == 5
 
 Wenn Auswahl == 0
     Programm beenden
-
+````
 ---
 
 # Modell des Systems
