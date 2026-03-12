@@ -226,5 +226,10 @@ Damit wird eine einfache Wissensdatenbank für Hotline-Mitarbeiter umgesetzt.
 # Struktogramm
 <img alt="mermaid-diagram" src="https://github.com/user-attachments/assets/d06c2315-ecf9-44b2-9bb1-5366a55f7a4e" />
 
+# Struktogram - wie im Unterricht besprochen
+
+[struktogramm-12-3-2026.pdf](https://github.com/user-attachments/files/25928626/struktogramm-12-3-2026.pdf)
+
+
 
 
