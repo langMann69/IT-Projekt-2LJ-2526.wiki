@@ -77,5 +77,7 @@ Am Ende des Sprints verfügt das System über folgende Funktionen:
 - Fragen speichern
 - Fragen suchen
 - Fragen bearbeiten
+[Struktogramm_1und2.pdf](https://github.com/user-attachments/files/27339528/Struktogramm_1und2.pdf)
+
 - Fragen löschen
 - Menüsystem zur Bedienung
